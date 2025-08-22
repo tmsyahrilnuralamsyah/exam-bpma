@@ -51,6 +51,7 @@ class News extends Model implements HasMedia
     public function getDefaultImageAttribute()
     {
         $media = $this->getFirstMedia('default_image');
+        
         if ($media) {
             return [
                 'url' => $media->getUrl(),

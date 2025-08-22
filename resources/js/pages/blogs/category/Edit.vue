@@ -19,11 +19,11 @@ function fetchEditData() {
     store.dispatch('Blogs/Categories/BlogCategorySingleModule/fetchEditData', id);
 }
 
-function storeData() {
-    const hasStored = store.dispatch('Blogs/Categories/BlogCategorySingleModule/storeData');
+function updateData() {
+    const hasUpdated = store.dispatch('Blogs/Categories/BlogCategorySingleModule/updateData');
 
-    hasStored.then((response) => {
-        // get data response after data save
+    hasUpdated.then((response) => {
+        // get data response after data update
         let result = response.data.data
 
         if(response.status === 200 || response.status === 201) {
@@ -82,7 +82,7 @@ onMounted(() => {
 
             <CategoryForm
                 :form_type="formType"
-                :submitAction="storeData"
+                :submitAction="updateData"
             />
         </div>
     </AppLayout>

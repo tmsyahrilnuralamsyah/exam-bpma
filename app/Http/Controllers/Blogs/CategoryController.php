@@ -31,7 +31,7 @@ class CategoryController extends Controller
 
     public function store(Request $request): Response
     {
-        // Validate and store the category
+        // Redirect to index after store - actual store is handled by API
         return redirect()->route('blogs.category.index');
     }
 
@@ -45,7 +45,7 @@ class CategoryController extends Controller
 
     public function update(Request $request, int $id): Response
     {
-        // Validate and update the category
+        // Redirect to index after update - actual update is handled by API
         return redirect()->route('blogs.category.index');
     }
 

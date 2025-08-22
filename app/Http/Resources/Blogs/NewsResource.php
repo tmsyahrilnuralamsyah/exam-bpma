@@ -40,15 +40,9 @@ class NewsResource extends JsonResource
             $data['published_at'] = Carbon::parse($this->published_at)->toDateTimeString();
         }
 
-        // Featured image logic
-        $defaultImage = $this->getFirstMedia('default_image');
-        if ($defaultImage) {
-            $data['default_image'] = [
-                'url'           => $defaultImage->getUrl(),
-                'name'          => $defaultImage->name,
-                'thumbnail_url' => $defaultImage->getUrl('thumb'),
-                'mime_type'     => $defaultImage->mime_type,
-            ];
+        // Featured image logic - use the accessor method
+        if ($this->default_image) {
+            $data['default_image'] = $this->default_image;
         }
 
         return $data;

@@ -11,5 +11,11 @@ Route::group(['namespace' => 'App\Http\Controllers\Api', 'middleware' => []], fu
          */
         Route::resource('categories', 'CategoriesApiController');
             // Route::patch('categories/{category}/status', 'BlogsCategoriesApiController@updateStatus');
+        
+        /**
+         * List of news
+         */
+        Route::resource('news', 'NewsApiController');
+        Route::patch('news/{news}/status', 'NewsApiController@updateStatus');
     });
 });

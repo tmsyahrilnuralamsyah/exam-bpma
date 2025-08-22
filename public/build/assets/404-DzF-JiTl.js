@@ -1,0 +1,1 @@
+import{c as a,o as c,b as s}from"./app-DZceIHvF.js";const l=(e,o)=>{const t=e.__vccOpts||e;for(const[n,r]of o)t[n]=r;return t},p={};function u(e,o,t,n,r,_){return c(),a("div",null,o[0]||(o[0]=[s("h1",null,"404 - Not Found",-1),s("p",null,"The page you are looking for does not exist.",-1)]))}const f=l(p,[["render",u]]);export{f as default};
